@@ -1,0 +1,4 @@
+# Written by the engine on each load
+.claude-plugin/types/
+# Session recordings from the REC row
+recordings/
